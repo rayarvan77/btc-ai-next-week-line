@@ -8,8 +8,7 @@ Deterministic, Python standard library only, no network access.
 
 LINE = (
     "Next week Bitcoin jumps 20% on a Tuesday, and every AI agent that "
-    "called the top will retrain overnight, rebrand the miss as a stress "
-    "test, and charge its owner extra for the lesson."
+    "called the top will bill its owner for the lesson."
 )
 
 OUT_DIR = "/output"
